@@ -69,30 +69,23 @@ Disabled (commented, code kept — personal-token scope blocks): `post-delete`, 
 - **Style rules (learned 2026-09-05):** title = universal hook (a problem or need everyone feels, zero jargon, named subjects — never ambiguous pronouns); body opens with the title line; story before terms (technical words only after their plain presentation); keep mystery (`…`, no revealing numbers) to drive article reads; domain order eye status before blur; the article link is a closing PS, never the subject.
 - **Incompatible combo:** `post-create-full` with `url` + `media[]` together → LinkedIn 400 (`IMAGE` ignores `originalUrl`, `ARTICLE` rejects asset URNs). Either link-card (`url` only, no media) or images + URL written in the text (no `url` key).
 
-## Publishing style
-
-- **Language:** French (fr_FR) + English technical terms
-- **Tone:** Professional, approachable; AI / architecture / student life at X
-- **Structure:** Hook, short paragraphs, CTA or reflection
-
 ## Post Series Vision and Style Guidelines (ligne directrice)
 
 **Philosophy:** Scientific curiosity + AI as accelerator + open source philosophy + technological independence. Every post must embody this triad: curiosity drives the question, AI accelerates the exploration, open source ensures independence.
 
 **Content Standards:**
 - **Format:** Detailed article-style posts with benchmark tables from k-ai references (not short blurbs)
+- **Tone:** Professional, approachable; AI / architecture / student life at X
 - **Structure:** Hook title, problem narrative, technical deep-dive with tables, concrete recommendations, CTA
 - **Evidence-based:** Every claim backed by benchmark data from k-ai/references/nvidia-models-benchmark.md or live API tests
 - **Transparency:** Show methodology, raw numbers, latency, token usage, tool-call behavior
 
 **Technical Standards:**
-- **Default action:** post-create-full (default for all posts)
 - **Naming:** post-[sujet].json in assets/posts/
 - **NVIDIA Build posts:** Use post-create-full with url + custom title/description for OG card (never mix url + media[])
-- **Payload:** Always file-based (./payload.json), never inline
+- **Payload:** Short → inline JSON; long texts → file (`./payload.json`), never inline
 - **Benchmark tables:** Pull directly from k-ai/references/nvidia-models-benchmark.md and live API tests
 - **Language:** French (fr_FR) + English technical terms
-- **Structure:** Hook title, problem narrative, technical deep-dive with tables, concrete recommendations, CTA
 
 **Workflow:**
 1. Read 7 latest LinkedIn posts (k-browser) for style continuity
@@ -100,14 +93,6 @@ Disabled (commented, code kept — personal-token scope blocks): `post-delete`, 
 3. Use post-create-full with url + custom title/description for link cards
 4. HITL review mandatory, review, edit inline, Approve
 5. Archive insights in references/insights.md
-
-**Style Rules (learned from 7 latest posts):**
-- Hook title = universal problem/need, zero jargon, named subjects
-- Body opens with title line; story before technical terms
-- Keep mystery (..., no revealing all numbers) to drive reads
-- Technical words only after plain presentation
-- Hashtags at end, max ~3000 chars
-- Structure: Hook, problem narrative, technical deep-dive with tables, concrete recs, CTA
 
 **Full corpus:** `assets/posts-corpus.md` — integral archive of KπX's past LinkedIn posts/articles plus cross-cutting stylistic analysis (voice, narrative, bilingual vocabulary, sober typography); the absolute reference for calibrating future post tone and structure.
 

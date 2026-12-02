@@ -52,7 +52,7 @@ Voici comment c est construit.
 
 Un seul fichier LaTeX, un Makefile, deux pipelines CI, et un checker automatise.
 
-Quand je push sur master :
+Quand je push sur main :
 - GitHub Actions compile le LaTeX (pdflatex double pass), genere un PDF et une preview PNG
 - La preview PNG est automatiquement commitee dans le README, elle reste toujours a jour
 - GitLab CI fait pareil en parallele (artifacts 1 an vs 90 jours sur GitHub)
@@ -64,7 +64,7 @@ Le checker :
 make check tourne a chaque commit : verifie les tirets, compile le PDF, et verifie qu il fait exactement 1 page. Sinon ca bloque. Mon CV ne passe jamais sur main s il fait 2 pages.
 
 Les branches pour les offres :
-Ce qui change tout : pour une offre specifique, je cree une branche. Par exemple mission-immobiliere, j ai adapte le header et les skills en 3 minutes, le CV generique sur master n a jamais bouge.
+Ce qui change tout : pour une offre specifique, je cree une branche. Par exemple mission-immobiliere, j ai adapte le header et les skills en 3 minutes, le CV generique sur main n a jamais bouge.
 
 Un CV generique toujours a jour et des versions personnalisees tracables, sans pollution.
 
