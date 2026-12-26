@@ -60,6 +60,7 @@ Disabled (commented, code kept — personal-token scope blocks): `post-delete`, 
 
 ## Posting rule
 
+- **Canonical style SoT (Mandatory):** Always read `$HOME/.agents/skills/<operator>/references/style.md` before drafting any post, comment, or LinkedIn message on KπX's behalf (sobriety, zero flattery, zero em/en dashes).
 - **Default: `post-create-full`.** Almost every KπX post carries images and/or a link — `full` covers text-only too (`media: []`, no `url`). `post-create-image` only for exactly 1 image, `post-create` only for pure text.
 - **LinkedIn text = plain text.** No markdown: titles/bold/italic via unicode (𝐛𝐨𝐥𝐝, 𝑖𝑡𝑎𝑙𝑖𝑞𝑢𝑒), structure via emojis/paragraphs/`•`/`→`, hashtags at end. Max ~3000 chars/post — longer → thread via `comment-create`/`comment-reply`, or long-form elsewhere + URL share.
 - **Images = `media[]`** (local paths or http), each with `alt_text` (+ `title`). No OMoBlur faces, no internal paths/data (DxO rule).
